@@ -1,0 +1,9 @@
+flask
+flask-cors
+face-recognition
+opencv-python-headless
+numpy
+pandas
+scikit-learn
+openpyxl
+gunicorn
